@@ -4,10 +4,10 @@
 
 [![test](https://github.com/meganemura/buffer-pane/actions/workflows/test.yml/badge.svg)](https://github.com/meganemura/buffer-pane/actions/workflows/test.yml)
 
-buffer-pane は、transcript の横に pane を開き、次に agent に伝えることを書いておける Claude Code の plugin（mod）である。
+buffer-pane は、会話履歴の横にペインを開き、エージェントへの次の依頼を書き留めておける Claude Code のプラグイン（mod）である。
 
-agent が長いターンを実行している間に、次の依頼を思いつくことはよくある。
-プロンプト欄の文字は、Enter 1 回で agent に届く。
+エージェントの処理を待っている間に、次の依頼を思いつくことはよくある。
+プロンプト欄の文字は、Enter キーを押すだけでエージェントに送信される。
 Enter を押すとターンを中断するか、文字が順番待ちに入る。
 pane は、準備ができるまでその文字をためておく場所である。
 
